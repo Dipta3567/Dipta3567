@@ -1,0 +1,78 @@
+# Builds the GitHub stats card, the top-languages card, the 3D contribution calendar
+# and the contribution snake
+# in the portfolio's colours, once a day, and saves them in the profile/ folder.
+# Free, needs no extra secrets: it uses the built-in GITHUB_TOKEN.
+
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # every day at 00:00 Bangladesh time
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write # needed to commit the generated images
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # ---- Stats card (dark + light) ----
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&ring_color=38BDF8&custom_title=GitHub%20Stats
+          path: profile/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=00000000&title_color=0369A1&icon_color=4F46E5&text_color=334155&ring_color=0369A1&custom_title=GitHub%20Stats
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # ---- Top languages card (dark + light) ----
+      - name: Top languages (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=CBD5E1
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0369A1&text_color=334155
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # ---- Contribution snake (dark + light), cyan and indigo like the portfolio ----
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161B22,#0C4A6E,#0369A1,#0EA5E9,#7DD3FC
+            profile/snake-light.svg?palette=github-light&color_snake=#4F46E5&color_dots=#EBEDF0,#BAE6FD,#7DD3FC,#38BDF8,#0369A1
+
+      # ---- 3D contribution calendar (a city of your contributions, animated) ----
+      - name: 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit the new images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg profile-3d-contrib/*.svg
+          git commit -m "Update profile cards" || exit 0
+          git push
