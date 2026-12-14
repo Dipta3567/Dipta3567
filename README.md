@@ -101,9 +101,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-featured-work-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/section-03-featured-work-light.svg" />
-  <img width="100%" alt="03 Featured Work" src="./assets/section-03-featured-work-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-03-projects-light.svg" />
+  <img width="100%" alt="03 Projects" src="./assets/section-03-projects-dark.svg" />
 </picture>
 
 <table>
@@ -113,34 +113,6 @@
       <sub><code>Cybersecurity</code> <code>Web App</code></sub>
       <p>Browser-only simulator of an end-to-end encrypted newsroom tip line, with a guided story mode, protocol playground and a multi-level attacker ("Eve") simulation. RSA-PSS signatures, RSA-OAEP + AES-256-GCM hybrid encryption, ECDH and Diffie-Hellman with forward secrecy, Argon2id password hashing.</p>
       <sub><b>38/38</b> tests passing &nbsp;·&nbsp; <b>6</b> live attack scenarios &nbsp;·&nbsp; Next.js · TypeScript · Web Crypto</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Brain Tumor MRI Classification</h3>
-      <sub><code>Machine Learning</code> <code>Computer Vision</code> <code>Thesis</code></sub>
-      <p>Patient-disjoint brain tumor MRI classification using stage-wise attention and Vision Transformers, with quantitative explainability analysis.</p>
-      <sub>Vision Transformers · Stage-wise attention · Explainability</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌊 Multimodal Bangla Disaster Severity</h3>
-      <sub><code>Machine Learning</code> <code>NLP</code> <code>Datathon 2026</code></sub>
-      <p>Cross-attention multimodal model that fuses images and Bangla text to rate disaster severity.</p>
-      <sub>Best public leaderboard score <b>0.65784</b> &nbsp;·&nbsp; DINOv2 · XLM-RoBERTa</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💬 EmoMix-3L</h3>
-      <sub><code>Machine Learning</code> <code>NLP</code></sub>
-      <p>Multilingual emotion detection on trilingual text, fine-tuning and comparing MuRIL, mBERT and IndicBERT.</p>
-      <sub>MuRIL: <b>91%</b> accuracy &nbsp;·&nbsp; <b>0.907</b> weighted F1</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🦠 Malware Family Classification</h3>
-      <sub><code>Machine Learning</code> <code>Cybersecurity</code></sub>
-      <p>Deep learning models trained on binary-to-image representations of malware, with explainability analysis to classify malware families.</p>
-      <sub>Deep Learning · Explainability</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🛰️ NetSight-AI</h3>
@@ -168,9 +140,61 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-github-activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/section-04-github-activity-light.svg" />
-  <img width="100%" alt="04 GitHub Activity" src="./assets/section-04-github-activity-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-research-papers-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-04-research-papers-light.svg" />
+  <img width="100%" alt="04 Research and Papers" src="./assets/section-04-research-papers-dark.svg" />
+</picture>
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🧠 Patient-Disjoint Brain Tumor MRI Classification</h3>
+      <sub><code>Undergraduate Thesis</code> <code>Machine Learning</code> <code>Computer Vision</code></sub>
+      <p>Evaluated stage-wise attention architectures and Vision Transformers under patient-disjoint splitting, with quantitative explainability analysis.</p>
+      <sub>Completed Dec 2026 &nbsp;·&nbsp; Vision Transformers · Stage-wise attention · Explainability</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🦠 Malware Family Classification</h3>
+      <sub><code>Machine Learning</code> <code>Cybersecurity</code></sub>
+      <p>Deep learning models trained on binary-to-image representations of malware, with explainability analysis to classify malware families.</p>
+      <sub>Deep Learning · Explainability</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💬 EmoMix-3L</h3>
+      <sub><code>Machine Learning</code> <code>NLP</code></sub>
+      <p>Multilingual emotion detection on trilingual text, fine-tuning and comparing MuRIL, mBERT and IndicBERT.</p>
+      <sub>MuRIL: <b>91%</b> accuracy &nbsp;·&nbsp; <b>0.907</b> weighted F1</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-05-hackathons-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-05-hackathons-light.svg" />
+  <img width="100%" alt="05 Hackathons" src="./assets/section-05-hackathons-dark.svg" />
+</picture>
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>🌊 Multimodal Bangla Disaster Severity Detection</h3>
+      <sub><code>Datathon 2026</code> <code>Machine Learning</code> <code>Computer Vision</code> <code>NLP</code></sub>
+      <p>Cross-attention multimodal model that fuses images and Bangla text to rate disaster severity.</p>
+      <sub>Best public leaderboard score <b>0.65784</b> &nbsp;·&nbsp; DINOv2 · XLM-RoBERTa · Cross-attention &nbsp;·&nbsp; Jun 2026</sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-06-github-activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-06-github-activity-light.svg" />
+  <img width="100%" alt="06 GitHub Activity" src="./assets/section-06-github-activity-dark.svg" />
 </picture>
 
 <!-- Run the "Update profile cards" workflow once (Actions tab → Run workflow) to create the images below. -->
@@ -206,9 +230,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-05-certifications-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/section-05-certifications-light.svg" />
-  <img width="100%" alt="05 Certifications" src="./assets/section-05-certifications-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-07-certifications-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-07-certifications-light.svg" />
+  <img width="100%" alt="07 Certifications" src="./assets/section-07-certifications-dark.svg" />
 </picture>
 
 <p>
@@ -221,9 +245,9 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-06-lets-connect-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/section-06-lets-connect-light.svg" />
-  <img width="100%" alt="06 Let's Connect" src="./assets/section-06-lets-connect-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-08-lets-connect-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-08-lets-connect-light.svg" />
+  <img width="100%" alt="08 Let's Connect" src="./assets/section-08-lets-connect-dark.svg" />
 </picture>
 
 <p align="center">
