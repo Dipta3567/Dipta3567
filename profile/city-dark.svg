@@ -45,7 +45,7 @@
     <circle cx="843" cy="28" r="4" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
     <circle cx="843" cy="28" r="4" fill="none" stroke="#34D399"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
     <text x="854" y="32" fill="#34D399" font-weight="700" letter-spacing="1">LIVE</text>
-    <text x="1174" y="32" fill="#94A3B8" text-anchor="end">synced 21 Dec 2026 · 10:31 GMT+6</text>
+    <text x="1174" y="32" fill="#94A3B8" text-anchor="end">synced 21 Dec 2026 · 17:46 GMT+6</text>
   </g>
   <line x1="20" y1="54" x2="1180" y2="54" stroke="#38BDF8" stroke-opacity="0.22"/>
 <g class="rise" style="animation-delay:0.3s"><text x="846" y="96" class="label">CONTRIBUTIONS · 12 MO</text><text x="845" y="126" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="26" fill="url(#cdbrand)">163</text><text x="1014" y="96" class="label">ACTIVE DAYS · 12 MO</text><text x="1013" y="126" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="26" fill="#F8FAFC">25</text><text x="846" y="160" class="label">BUSIEST DAY</text><text x="845" y="190" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="26" fill="#F8FAFC">19 Dec · 66</text><text x="1014" y="160" class="label">CURRENT STREAK</text><text x="1013" y="190" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="26" fill="#FBBF24">5 days</text></g>

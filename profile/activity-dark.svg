@@ -43,7 +43,7 @@
     <circle cx="843" cy="28" r="4" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
     <circle cx="843" cy="28" r="4" fill="none" stroke="#34D399"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
     <text x="854" y="32" fill="#34D399" font-weight="700" letter-spacing="1">LIVE</text>
-    <text x="1174" y="32" fill="#94A3B8" text-anchor="end">synced 21 Dec 2026 · 10:31 GMT+6</text>
+    <text x="1174" y="32" fill="#94A3B8" text-anchor="end">synced 21 Dec 2026 · 17:46 GMT+6</text>
   </g>
   <line x1="20" y1="54" x2="1180" y2="54" stroke="#38BDF8" stroke-opacity="0.22"/>
 <g font-family="'JetBrains Mono','Cascadia Code',Consolas,ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.4" fill="#475569" class="fade" style="animation-delay:1.3s">
