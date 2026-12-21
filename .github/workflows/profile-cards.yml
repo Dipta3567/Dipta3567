@@ -1,1 +1,107 @@
+# Keeps the GitHub Activity section of the profile README live, in the portfolio's colours:
+#   · profile/dashboard-*.svg   live stats dashboard (scripts/live-profile.mjs)
+#   · profile/city-*.svg        animated 3D contribution city, the one the README shows (same script)
+#   · profile/activity-*.svg    terminal "git log" of the latest public commits (same script)
+#   · README.md                 the "Fresh from the lab" block of newest repositories (same script)
+#   · profile-3d-contrib/*.svg  extra 3D calendars from yoshi389111/github-profile-3d-contrib (not shown in the README)
+#   · profile/snake-*.svg       contribution snake
+#
+# Runs every hour and right after any change to the script or this file. It commits only when
+# something actually changed, so a quiet hour adds no commit. Each card is built in its own step,
+# so one failing card never stops the others from being committed; the run still turns red at the
+# end so you can see which one failed.
+#
+# Private contributions: the built-in GITHUB_TOKEN only sees public work. To count private
+# contributions too, add a repository secret named PROFILE_TOKEN holding a classic personal
+# access token with the read:user scope (Settings → Developer settings → Personal access tokens).
+# Without it, everything still works with public data.
 
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "17 * * * *" # every hour, at minute 17
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile-cards.yml"
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write # needed to commit the generated images
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    env:
+      PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+    steps:
+      # Always start from the newest main, so a run that waited in the queue behind
+      # another one doesn't rebuild on top of an old commit.
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      # ---- Live dashboard, commit log and newest-repositories block ----
+      - name: Live dashboard and 3D city
+        id: live
+        continue-on-error: true
+        run: node scripts/live-profile.mjs
+        env:
+          GITHUB_TOKEN: ${{ env.PROFILE_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      # ---- Contribution snake (dark + light), cyan and indigo like the portfolio ----
+      - name: Contribution snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ env.PROFILE_TOKEN }}
+          outputs: |
+            profile/snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161B22,#0C4A6E,#0369A1,#0EA5E9,#7DD3FC
+            profile/snake-light.svg?palette=github-light&color_snake=#4F46E5&color_dots=#EBEDF0,#BAE6FD,#7DD3FC,#38BDF8,#0369A1
+
+      # ---- 3D contribution calendar (a city of your contributions, animated) ----
+      - name: 3D contribution calendar
+        id: yoshi
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ env.PROFILE_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit the new images
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile profile-3d-contrib README.md
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "Update profile cards"
+          # If something else was pushed meanwhile, replay on top of it and keep the
+          # freshly generated files wherever both touched the same lines.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "Push rejected (attempt $attempt); rebasing on the latest main."
+            git pull --rebase -X theirs origin "main"
+          done
+          exit 1
+
+      - name: Report a card that failed
+        if: ${{ !cancelled() && (steps.live.outcome == 'failure' || steps.snake.outcome == 'failure' || steps.yoshi.outcome == 'failure') }}
+        run: |
+          echo "live dashboard + 3D city: ${{ steps.live.outcome }}"
+          echo "snake:                    ${{ steps.snake.outcome }}"
+          echo "extra 3D calendars:       ${{ steps.yoshi.outcome }}"
+          exit 1
