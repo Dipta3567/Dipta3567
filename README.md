@@ -234,7 +234,15 @@
 <h4>🧪 Fresh from the lab &nbsp;<sub><code>auto-updated hourly</code></sub></h4>
 
 <!-- LIVE:REPOS:START -->
-<p><sub>Everything shipped in the last 90 days is featured above ↑ &nbsp;·&nbsp; new repositories show up here on their own within the hour.</sub></p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Dipta3567/MyShelf"><b>MyShelf</b></a><br />
+      <sub><code>TypeScript</code> · updated 26 Dec 2026</sub>
+      <p>MyShelf is a modified version of Readest. The reader itself, and most of what makes this app good, is the work of the Readest developers. If you want a polished, well-supported reader, please use and support Readest. MyShelf is an unofficial personal project and is not connected to or endorsed by them.</p>
+    </td>
+  </tr>
+</table>
 <!-- LIVE:REPOS:END -->
 
 <br />

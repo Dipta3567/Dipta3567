@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 414" width="1200" height="414" role="img" aria-labelledby="alt ald">
 <title id="alt">Latest public commits by Dipta3567</title>
-<desc id="ald">NetSight-AI: Add the download link and real clone URL to the README; NetSight-AI: first commit; Circuit-Doctor-RLC-Simulator: Add the live demo link and real clone URL to the README; Circuit-Doctor-RLC-Simulator: first commit; Page-Replacement-Simulator: Version the CSS and script links so browsers load new files after an …; Page-Replacement-Simulator: Start the animation when Run simulation is clicked; Page-Replacement-Simulator: first commit</desc>
+<desc id="ald">MyShelf: Revise README for clarity and consistency; MyShelf: MyShelf 1.0.0, a modified version of Readest v0.12.26; NetSight-AI: Add the download link and real clone URL to the README; NetSight-AI: first commit; Circuit-Doctor-RLC-Simulator: Add the live demo link and real clone URL to the README; Circuit-Doctor-RLC-Simulator: first commit; Page-Replacement-Simulator: Version the CSS and script links so browsers load new files after an …</desc>
 <style>
   .rise{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
   @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
@@ -43,7 +43,7 @@
     <circle cx="843" cy="28" r="4" fill="#059669"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
     <circle cx="843" cy="28" r="4" fill="none" stroke="#059669"><animate attributeName="r" values="4;10" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="1.6s" repeatCount="indefinite"/></circle>
     <text x="854" y="32" fill="#059669" font-weight="700" letter-spacing="1">LIVE</text>
-    <text x="1174" y="32" fill="#64748B" text-anchor="end">synced 26 Dec 2026 · 01:49 GMT+6</text>
+    <text x="1174" y="32" fill="#64748B" text-anchor="end">synced 26 Dec 2026 · 18:56 GMT+6</text>
   </g>
   <line x1="20" y1="54" x2="1180" y2="54" stroke="#0369A1" stroke-opacity="0.18"/>
 <g font-family="'JetBrains Mono','Cascadia Code',Consolas,ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.4" fill="#94A3B8" class="fade" style="animation-delay:1.3s">
@@ -52,52 +52,52 @@
 <g font-family="'JetBrains Mono','Cascadia Code',Consolas,ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14"><g class="rise" style="animation-delay:1.60s">
     <rect x="32" y="110" width="1136" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.595"/>
     <circle cx="42" cy="127" r="3.5" fill="#059669"/>
-    <text x="52" y="132" fill="#B45309">b2ceabb</text>
-    <text x="140" y="132" fill="#64748B">19 Dec 16:22</text>
-    <text x="268" y="132" fill="#0369A1" font-weight="700">NetSight-AI</text>
-    <text x="525.2" y="132" fill="#334155">Add the download link and real clone URL to the README</text>
+    <text x="52" y="132" fill="#B45309">3375286</text>
+    <text x="140" y="132" fill="#64748B">26 Dec 15:07</text>
+    <text x="268" y="132" fill="#0369A1" font-weight="700">MyShelf</text>
+    <text x="525.2" y="132" fill="#334155">Revise README for clarity and consistency</text>
   </g><g class="rise" style="animation-delay:1.82s">
     
     <circle cx="42" cy="161" r="3.5" fill="#4F46E5"/>
-    <text x="52" y="166" fill="#B45309">7905723</text>
-    <text x="140" y="166" fill="#64748B">19 Dec 16:17</text>
-    <text x="268" y="166" fill="#0369A1" font-weight="700">NetSight-AI</text>
-    <text x="525.2" y="166" fill="#334155">first commit</text>
+    <text x="52" y="166" fill="#B45309">1ad603c</text>
+    <text x="140" y="166" fill="#64748B">25 Dec 22:52</text>
+    <text x="268" y="166" fill="#0369A1" font-weight="700">MyShelf</text>
+    <text x="525.2" y="166" fill="#334155">MyShelf 1.0.0, a modified version of Readest v0.12.26</text>
   </g><g class="rise" style="animation-delay:2.04s">
     <rect x="32" y="178" width="1136" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.595"/>
     <circle cx="42" cy="195" r="3.5" fill="#4F46E5"/>
-    <text x="52" y="200" fill="#B45309">6f62348</text>
-    <text x="140" y="200" fill="#64748B">19 Dec 16:13</text>
-    <text x="268" y="200" fill="#0369A1" font-weight="700">Circuit-Doctor-RLC-Simulator</text>
-    <text x="525.2" y="200" fill="#334155">Add the live demo link and real clone URL to the README</text>
+    <text x="52" y="200" fill="#B45309">b2ceabb</text>
+    <text x="140" y="200" fill="#64748B">19 Dec 16:22</text>
+    <text x="268" y="200" fill="#0369A1" font-weight="700">NetSight-AI</text>
+    <text x="525.2" y="200" fill="#334155">Add the download link and real clone URL to the README</text>
   </g><g class="rise" style="animation-delay:2.26s">
     
     <circle cx="42" cy="229" r="3.5" fill="#4F46E5"/>
-    <text x="52" y="234" fill="#B45309">f1c130b</text>
-    <text x="140" y="234" fill="#64748B">19 Dec 16:01</text>
-    <text x="268" y="234" fill="#0369A1" font-weight="700">Circuit-Doctor-RLC-Simulator</text>
+    <text x="52" y="234" fill="#B45309">7905723</text>
+    <text x="140" y="234" fill="#64748B">19 Dec 16:17</text>
+    <text x="268" y="234" fill="#0369A1" font-weight="700">NetSight-AI</text>
     <text x="525.2" y="234" fill="#334155">first commit</text>
   </g><g class="rise" style="animation-delay:2.48s">
     <rect x="32" y="246" width="1136" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.595"/>
     <circle cx="42" cy="263" r="3.5" fill="#4F46E5"/>
-    <text x="52" y="268" fill="#B45309">a9a34df</text>
-    <text x="140" y="268" fill="#64748B">19 Dec 15:56</text>
-    <text x="268" y="268" fill="#0369A1" font-weight="700">Page-Replacement-Simulator</text>
-    <text x="525.2" y="268" fill="#334155">Version the CSS and script links so browsers load new files after an …</text>
+    <text x="52" y="268" fill="#B45309">6f62348</text>
+    <text x="140" y="268" fill="#64748B">19 Dec 16:13</text>
+    <text x="268" y="268" fill="#0369A1" font-weight="700">Circuit-Doctor-RLC-Simulator</text>
+    <text x="525.2" y="268" fill="#334155">Add the live demo link and real clone URL to the README</text>
   </g><g class="rise" style="animation-delay:2.70s">
     
     <circle cx="42" cy="297" r="3.5" fill="#4F46E5"/>
-    <text x="52" y="302" fill="#B45309">73fdb7c</text>
-    <text x="140" y="302" fill="#64748B">19 Dec 15:47</text>
-    <text x="268" y="302" fill="#0369A1" font-weight="700">Page-Replacement-Simulator</text>
-    <text x="525.2" y="302" fill="#334155">Start the animation when Run simulation is clicked</text>
+    <text x="52" y="302" fill="#B45309">f1c130b</text>
+    <text x="140" y="302" fill="#64748B">19 Dec 16:01</text>
+    <text x="268" y="302" fill="#0369A1" font-weight="700">Circuit-Doctor-RLC-Simulator</text>
+    <text x="525.2" y="302" fill="#334155">first commit</text>
   </g><g class="rise" style="animation-delay:2.92s">
     <rect x="32" y="314" width="1136" height="32" rx="8" fill="#FFFFFF" fill-opacity="0.595"/>
     <circle cx="42" cy="331" r="3.5" fill="#4F46E5"/>
-    <text x="52" y="336" fill="#B45309">0be5d2b</text>
-    <text x="140" y="336" fill="#64748B">19 Dec 15:40</text>
+    <text x="52" y="336" fill="#B45309">a9a34df</text>
+    <text x="140" y="336" fill="#64748B">19 Dec 15:56</text>
     <text x="268" y="336" fill="#0369A1" font-weight="700">Page-Replacement-Simulator</text>
-    <text x="525.2" y="336" fill="#334155">first commit</text>
+    <text x="525.2" y="336" fill="#334155">Version the CSS and script links so browsers load new files after an …</text>
   </g></g>
 <g font-family="'JetBrains Mono','Cascadia Code',Consolas,ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" class="fade" style="animation-delay:3.34s">
   <text x="38" y="390" fill="#94A3B8">$</text>
